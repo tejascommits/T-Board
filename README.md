@@ -1,4 +1,4 @@
-# Z-Board
+# T-Board
 
 Frosted glass keyboard mod based on Gboard (`18.8.3.1022711984-release-arm64-v8a`) with luminous contour styling, spring press-pop motion, inline calculator, custom fonts/emoji packs, and **AI Write** (proofread & rewrite).
 
@@ -10,12 +10,13 @@ Grab the latest signed APK from the **[Releases](../../releases/latest)** page.
 
 | Field | Value |
 | --- | --- |
-| File | `Z-Board-Writing-Toolbar-Fixed.apk` |
+| File | `T-Board.apk` |
+| App Name | `T-Board` |
 | Package | `com.zboard.gboard` |
 | Version | `18.8.3.1022711984-release-arm64-v8a` (`176125038`) |
 | Architecture | `arm64-v8a` |
 | Minimum Android | Android 12 (API 32+) |
-| SHA-256 | `D8D0AEE51B85FE27458E6F8EEB80F2925CE77BAFA95CD6996FCDCA2E015E819D` |
+| SHA-256 | `8087C1E3C1C13DB5E0CB931C59D1CBE9F57FC5932ABDB7BC8E37DE0E13439AA3` |
 
 ## Features
 
@@ -23,18 +24,18 @@ Grab the latest signed APK from the **[Releases](../../releases/latest)** page.
 - **120fps Spring Motion & Haptics:** Damped-spring press-pop animation, fingertip spotlight, neighbor proximity glow, and O-Haptics tap feedback.
 - **AI Write (Proofread & Rewrite):**
   - Actions: **Proofread**, **Professional**, **Casual**, **Polite**, and **Concise** (always previews before replacing text).
-  - **Offline mode:** Import a local Gemma 3 1B (`gemma3-1b-it-int4.task`) model in **Z-Board Tweaks** — no network requests are made in offline mode.
+  - **Offline mode:** Import a local Gemma 3 1B (`gemma3-1b-it-int4.task`) model in **T-Board Tweaks** — no network requests are made in offline mode.
   - **Cloud mode:** Bring your own Google AI Studio Gemini API key (stored encrypted locally using Android Keystore).
-  - Accessible from the **Toolbox** menu (`AI Write`) and optional toolbar toggle in **Z-Board Tweaks → Writing tools**.
+  - Accessible from the **Toolbox** menu (`AI Write`) and optional toolbar toggle in **T-Board Tweaks → Writing tools**.
 - **Inline Calculator:** Evaluates trailing math expressions right in the suggestion strip (disabled on password/PIN fields).
-- **Custom Fonts & Emoji Packs:** Import `.ttf`/`.otf` fonts and emoji packs via **Z-Board Tweaks**.
+- **Custom Fonts & Emoji Packs:** Import `.ttf`/`.otf` fonts and emoji packs via **T-Board Tweaks**.
 
 ## Installation
 
-1. Download `Z-Board-Writing-Toolbar-Fixed.apk` from [Releases](../../releases/latest).
+1. Download `T-Board.apk` from [Releases](../../releases/latest).
 2. Install the APK on your **OnePlus**, **Realme**, or **OPPO** (`arm64-v8a`) device (allow installing unknown apps if prompted).
-3. Open **Z-Board** and enable it in **Settings → System → Languages & input**, then set it as your default keyboard.
-4. Open **Z-Board Tweaks** to configure visuals, motion, and **Writing tools**.
+3. Open **T-Board** and enable it in **Settings → System → Languages & input**, then set it as your default keyboard.
+4. Open **T-Board Tweaks** to configure visuals, motion, and **Writing tools**.
 
 ## Privacy & Disclaimer
 

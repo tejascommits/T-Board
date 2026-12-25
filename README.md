@@ -12,11 +12,11 @@ Grab the latest signed APK from the **[Releases](../../releases/latest)** page.
 | --- | --- |
 | File | `T-Board.apk` |
 | App Name | `T-Board` |
-| Package | `com.zboard.gboard` |
+| Package | `com.tboard.gboard` |
 | Version | `18.8.3.1022711984-release-arm64-v8a` (`176125038`) |
 | Architecture | `arm64-v8a` |
 | Minimum Android | Android 12 (API 32+) |
-| SHA-256 | `8087C1E3C1C13DB5E0CB931C59D1CBE9F57FC5932ABDB7BC8E37DE0E13439AA3` |
+| SHA-256 | `448F3B60F51BDF5DFA4D8D03BFB84B924353007225F9CA595F897EAC6F21389F` |
 
 ## Features
 

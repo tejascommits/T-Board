@@ -43,3 +43,8 @@ Grab the latest signed APK from the **[Releases](../../releases/latest)** page.
 - Offline mode runs strictly on-device and makes zero network requests.
 - Password, email, URI, and incognito (`NO_PERSONALIZED_LEARNING`) fields are excluded from AI Write.
 - This is an unofficial personal modification and is not affiliated with Google, OnePlus, Realme, or OPPO.
+
+## Contributors
+
+- **[@tejascommits](https://github.com/tejascommits)** — Author & maintainer
+- **Antigravity** (AI coding assistant) — UI/icon refinements, packaging, and release automation

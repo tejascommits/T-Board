@@ -1,3 +1,5 @@
+![T-Board v1.0.2 Banner](assets/banner.png)
+
 # T-Board
 
 Enhanced Gboard mod (`18.8.4.1022711984-release-arm64-v8a`) with **AI Writing Tools**, **Gemini "Rambler" natural voice dictation**, **24h clipboard retention**, **Material You & custom dark-glass app icon**, and **built-in GitHub updates** — customized and maintained by **[@tejascommits](https://github.com/tejascommits)**.

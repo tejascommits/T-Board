@@ -1,50 +1,44 @@
 # T-Board
 
-Frosted glass keyboard mod based on Gboard (`18.8.3.1022711984-release-arm64-v8a`) with luminous contour styling, spring press-pop motion, inline calculator, custom fonts/emoji packs, and **AI Write** (proofread & rewrite).
-
-> **Compatibility Warning:** **Only works on ColorOS-based devices** — **OnePlus** (OxygenOS / ColorOS), **Realme** (Realme UI), and **OPPO** (ColorOS). It is **not** guaranteed or intended to work properly on non-ColorOS devices (such as Pixel, Samsung, Xiaomi, etc.).
+Enhanced Gboard mod (`18.8.4.1022711984-release-arm64-v8a`) with **AI Writing Tools**, **Gemini "Rambler" natural voice dictation**, **24h clipboard retention**, **Material You & custom dark-glass app icon**, and **built-in GitHub updates** — customized and maintained by **[@tejascommits](https://github.com/tejascommits)**.
 
 ## Download
 
-Grab the latest signed APK from the **[Releases](../../releases/latest)** page.
+Grab the latest signed APK from **[Releases](../../releases/latest)**.
 
 | Field | Value |
 | --- | --- |
 | File | `T-Board.apk` |
 | App Name | `T-Board` |
-| Package | `com.tboard.gboard` |
-| Version | `18.8.3.1022711984-release-arm64-v8a` (`176125038`) |
+| App Version | `1.0.2` |
+| Package ID | `com.tboard.gboard` |
+| Base Gboard | `18.8.4.1022711984-release-arm64-v8a` (`176125094`) |
 | Architecture | `arm64-v8a` |
-| Minimum Android | Android 12 (API 32+) |
-| SHA-256 | `448F3B60F51BDF5DFA4D8D03BFB84B924353007225F9CA595F897EAC6F21389F` |
+| Minimum Android | Android 10 (API 29+) |
+| Signing Cert SHA-256 | `203FE6633805A44800EE4C73F1F7900CCB00E9A26AB15D20C53AD384F997FFBD` |
+| APK SHA-256 | `E0BA5B59DAD07E7C6F41F545B830ADE25319F630AFD8A2883DB7915CA7DEE0D3` |
 
-## Features
+## What's New in v1.0.2
 
-- **Frosted Glass UI & Contour Glow:** Glass keycaps, toolbar pills, rounded corners, and dynamic dark/light theming with luminous contour rims.
-- **120fps Spring Motion & Haptics:** Damped-spring press-pop animation, fingertip spotlight, neighbor proximity glow, and O-Haptics tap feedback.
-- **AI Write (Proofread & Rewrite):**
-  - Actions: **Proofread**, **Professional**, **Casual**, **Polite**, and **Concise** (always previews before replacing text).
-  - **Offline mode:** Import a local Gemma 3 1B (`gemma3-1b-it-int4.task`) model in **T-Board Tweaks** — no network requests are made in offline mode.
-  - **Cloud mode:** Bring your own Google AI Studio Gemini API key (stored encrypted locally using Android Keystore).
-  - Accessible from the **Toolbox** menu (`AI Write`) and optional toolbar toggle in **T-Board Tweaks → Writing tools**.
-- **Inline Calculator:** Evaluates trailing math expressions right in the suggestion strip (disabled on password/PIN fields).
-- **Custom Fonts & Emoji Packs:** Import `.ttf`/`.otf` fonts and emoji packs via **T-Board Tweaks**.
+- **New Dark-Glass App Icon:** Custom two-layer adaptive icon (sculpted obsidian glass background + crisp silver-white keyboard foreground) across all densities (`mdpi`–`xxxhdpi`), plus a matching **Material You monochrome** themed icon.
+- **Upgraded to Gboard 18.8.4 Base:** Includes AI Writing Tools, Rambler natural voice dictation, 24-hour clipboard retention by default, Translate clipboard preview controls, and polished rounded corners.
+- **Built-In GitHub Updater:** Auto-check, manual **Check now**, **View all releases**, and **View changelog** links are all wired directly to `tejascommits/T-Board`.
+- **Clickable Author Profile:** Tapping **Author (`Tejas (@tejascommits)`)** in **T-Board updates** opens `https://github.com/tejascommits` (with navigation chevron).
+- **Independent Package & Signing:** Uses `com.tboard.gboard` (installs side-by-side with stock Gboard) and is signed with a personal 4096-bit RSA release key (`203FE663...`).
 
 ## Installation
 
 1. Download `T-Board.apk` from [Releases](../../releases/latest).
-2. Install the APK on your **OnePlus**, **Realme**, or **OPPO** (`arm64-v8a`) device (allow installing unknown apps if prompted).
-3. Open **T-Board** and enable it in **Settings → System → Languages & input**, then set it as your default keyboard.
-4. Open **T-Board Tweaks** to configure visuals, motion, and **Writing tools**.
+2. Install it on your `arm64-v8a` Android device.
+   - *Note:* If upgrading from an older `T-Board` (`v1.0.1` or earlier) signed with a different key, uninstall the previous `T-Board` first, then install `v1.0.2`.
+3. Enable **T-Board** in **Settings → System → Languages & input** and set it as your default keyboard.
 
-## Privacy & Disclaimer
+## License & Attribution
 
-- No API keys are bundled in the APK. If you use Gemini cloud mode, your own API key is encrypted on-device with Android Keystore.
-- Offline mode runs strictly on-device and makes zero network requests.
-- Password, email, URI, and incognito (`NO_PERSONALIZED_LEARNING`) fields are excluded from AI Write.
-- This is an unofficial personal modification and is not affiliated with Google, OnePlus, Realme, or OPPO.
+Licensed under the **GNU General Public License v3.0 (GPLv3)** — see [LICENSE](LICENSE).
 
-## Contributors
+T-Board `v1.0.2` is a customized fork derived from [PixelBoard](https://github.com/Akshayykadam/PixelBoard) by Akshay Kadam (`@Akshayykadam`), also licensed under GPLv3. Not affiliated with Google.
+
+## Maintainer
 
 - **[@tejascommits](https://github.com/tejascommits)** — Author & maintainer
-- **Antigravity** (AI coding assistant) — UI/icon refinements, packaging, and release automation
